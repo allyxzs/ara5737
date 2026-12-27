@@ -1,0 +1,10 @@
+name: ara5737
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Digital File Organization Chronicler — digital file organization chronicler with timeline, milestones, notes and retrospective (ARA 5737, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5737:
+    main: src/main.cr
